@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-11-29T20:29:09.287Z",
+  "updatedAt": "2026-11-30T08:16:59.676Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -20,9 +20,32 @@
       "wild": {
         "team": "Minnesota Vikings",
         "league": "nfl",
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "apiName": "Minnesota Vikings"
+      },
+      "totalWins": 28
+    },
+    {
+      "coach": "Julia",
+      "nfl": {
+        "team": "Jacksonville",
+        "wins": 8,
+        "losses": 3,
+        "apiName": "Jacksonville Jaguars"
+      },
+      "ncaa": {
+        "team": "Texas Tech",
+        "wins": 11,
+        "losses": 1,
+        "apiName": "Texas Tech Red Raiders"
+      },
+      "wild": {
+        "team": "Kentucky",
+        "league": "ncaaf",
+        "wins": 8,
+        "losses": 4,
+        "apiName": "Kentucky Wildcats"
       },
       "totalWins": 27
     },
@@ -48,29 +71,6 @@
         "apiName": "Houston Cougars"
       },
       "totalWins": 27
-    },
-    {
-      "coach": "Julia",
-      "nfl": {
-        "team": "Jacksonville",
-        "wins": 7,
-        "losses": 3,
-        "apiName": "Jacksonville Jaguars"
-      },
-      "ncaa": {
-        "team": "Texas Tech",
-        "wins": 11,
-        "losses": 1,
-        "apiName": "Texas Tech Red Raiders"
-      },
-      "wild": {
-        "team": "Kentucky",
-        "league": "ncaaf",
-        "wins": 8,
-        "losses": 4,
-        "apiName": "Kentucky Wildcats"
-      },
-      "totalWins": 26
     },
     {
       "coach": "Marian",
@@ -119,6 +119,29 @@
       "totalWins": 24
     },
     {
+      "coach": "Ellie",
+      "nfl": {
+        "team": "Cincinnati",
+        "wins": 8,
+        "losses": 3,
+        "apiName": "Cincinnati Bengals"
+      },
+      "ncaa": {
+        "team": "Penn State",
+        "wins": 7,
+        "losses": 5,
+        "apiName": "Penn State Nittany Lions"
+      },
+      "wild": {
+        "team": "USC Trojans",
+        "league": "ncaaf",
+        "wins": 9,
+        "losses": 3,
+        "apiName": "USC Trojans"
+      },
+      "totalWins": 24
+    },
+    {
       "coach": "Kelly Hanik",
       "nfl": {
         "team": "Chicago",
@@ -146,7 +169,7 @@
       "nfl": {
         "team": "Cleveland",
         "wins": 6,
-        "losses": 4,
+        "losses": 5,
         "apiName": "Cleveland Browns"
       },
       "ncaa": {
@@ -165,34 +188,11 @@
       "totalWins": 24
     },
     {
-      "coach": "Ellie",
-      "nfl": {
-        "team": "Cincinnati",
-        "wins": 7,
-        "losses": 3,
-        "apiName": "Cincinnati Bengals"
-      },
-      "ncaa": {
-        "team": "Penn State",
-        "wins": 7,
-        "losses": 5,
-        "apiName": "Penn State Nittany Lions"
-      },
-      "wild": {
-        "team": "USC Trojans",
-        "league": "ncaaf",
-        "wins": 9,
-        "losses": 3,
-        "apiName": "USC Trojans"
-      },
-      "totalWins": 23
-    },
-    {
       "coach": "Joel",
       "nfl": {
         "team": "Atlanta",
         "wins": 3,
-        "losses": 7,
+        "losses": 8,
         "apiName": "Atlanta Falcons"
       },
       "ncaa": {
@@ -257,6 +257,29 @@
       "totalWins": 21
     },
     {
+      "coach": "Montse",
+      "nfl": {
+        "team": "New England",
+        "wins": 6,
+        "losses": 5,
+        "apiName": "New England Patriots"
+      },
+      "ncaa": {
+        "team": "Georgia",
+        "wins": 11,
+        "losses": 1,
+        "apiName": "Georgia Bulldogs"
+      },
+      "wild": {
+        "team": "Maryland",
+        "league": "ncaaf",
+        "wins": 4,
+        "losses": 8,
+        "apiName": "Maryland Terrapins"
+      },
+      "totalWins": 21
+    },
+    {
       "coach": "Ruthie",
       "nfl": {
         "team": "Pittsburgh",
@@ -274,39 +297,16 @@
         "team": "Indianapolis",
         "league": "nfl",
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "apiName": "Indianapolis Colts"
       },
       "totalWins": 21
     },
     {
-      "coach": "Montse",
-      "nfl": {
-        "team": "New England",
-        "wins": 5,
-        "losses": 5,
-        "apiName": "New England Patriots"
-      },
-      "ncaa": {
-        "team": "Georgia",
-        "wins": 11,
-        "losses": 1,
-        "apiName": "Georgia Bulldogs"
-      },
-      "wild": {
-        "team": "Maryland",
-        "league": "ncaaf",
-        "wins": 4,
-        "losses": 8,
-        "apiName": "Maryland Terrapins"
-      },
-      "totalWins": 20
-    },
-    {
       "coach": "Christy",
       "nfl": {
         "team": "San Francisco",
-        "wins": 9,
+        "wins": 10,
         "losses": 1,
         "apiName": "San Francisco 49ers"
       },
@@ -323,13 +323,13 @@
         "losses": 9,
         "apiName": "Washington State Cougars"
       },
-      "totalWins": 19
+      "totalWins": 20
     },
     {
       "coach": "Andy",
       "nfl": {
         "team": "Houston",
-        "wins": 4,
+        "wins": 5,
         "losses": 6,
         "apiName": "Houston Texans"
       },
@@ -346,14 +346,14 @@
         "losses": 8,
         "apiName": "Kansas State Wildcats"
       },
-      "totalWins": 18
+      "totalWins": 19
     },
     {
       "coach": "SophRice",
       "nfl": {
         "team": "Baltimore",
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "apiName": "Baltimore Ravens"
       },
       "ncaa": {
@@ -376,7 +376,7 @@
       "nfl": {
         "team": "Seattle",
         "wins": 6,
-        "losses": 4,
+        "losses": 5,
         "apiName": "Seattle Seahawks"
       },
       "ncaa": {
@@ -418,11 +418,34 @@
       "totalWins": 17
     },
     {
+      "coach": "Sara",
+      "nfl": {
+        "team": "Washington",
+        "wins": 5,
+        "losses": 5,
+        "apiName": "Washington Commanders"
+      },
+      "ncaa": {
+        "team": "Virginia",
+        "wins": 7,
+        "losses": 5,
+        "apiName": "Virginia Cavaliers"
+      },
+      "wild": {
+        "team": "NYJets",
+        "league": "nfl",
+        "wins": 4,
+        "losses": 8,
+        "apiName": "New York Jets"
+      },
+      "totalWins": 16
+    },
+    {
       "coach": "Matt",
       "nfl": {
         "team": "Miami",
         "wins": 1,
-        "losses": 9,
+        "losses": 10,
         "apiName": "Miami Dolphins"
       },
       "ncaa": {
@@ -441,34 +464,11 @@
       "totalWins": 15
     },
     {
-      "coach": "Sara",
-      "nfl": {
-        "team": "Washington",
-        "wins": 4,
-        "losses": 5,
-        "apiName": "Washington Commanders"
-      },
-      "ncaa": {
-        "team": "Virginia",
-        "wins": 7,
-        "losses": 5,
-        "apiName": "Virginia Cavaliers"
-      },
-      "wild": {
-        "team": "NYJets",
-        "league": "nfl",
-        "wins": 3,
-        "losses": 8,
-        "apiName": "New York Jets"
-      },
-      "totalWins": 14
-    },
-    {
       "coach": "Kat",
       "nfl": {
         "team": "LA Chargers",
         "wins": 1,
-        "losses": 9,
+        "losses": 10,
         "apiName": "Los Angeles Chargers"
       },
       "ncaa": {
