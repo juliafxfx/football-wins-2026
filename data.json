@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-01T01:58:22.464Z",
+  "updatedAt": "2026-12-02T02:22:45.624Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -412,7 +412,7 @@
         "team": "Tampa Bay",
         "league": "nfl",
         "wins": 3,
-        "losses": 7,
+        "losses": 8,
         "apiName": "Tampa Bay Buccaneers"
       },
       "totalWins": 17
