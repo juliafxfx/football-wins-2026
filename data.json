@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-04T20:48:05.421Z",
+  "updatedAt": "2026-12-05T07:42:37.006Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -13,7 +13,7 @@
       },
       "ncaa": {
         "team": "Utah",
-        "wins": 12,
+        "wins": 13,
         "losses": 0,
         "apiName": "Utah Utes"
       },
@@ -24,7 +24,7 @@
         "losses": 3,
         "apiName": "Minnesota Vikings"
       },
-      "totalWins": 28
+      "totalWins": 29
     },
     {
       "coach": "Julia",
@@ -37,7 +37,7 @@
       "ncaa": {
         "team": "Texas Tech",
         "wins": 11,
-        "losses": 1,
+        "losses": 2,
         "apiName": "Texas Tech Red Raiders"
       },
       "wild": {
@@ -188,6 +188,29 @@
       "totalWins": 24
     },
     {
+      "coach": "Terry",
+      "nfl": {
+        "team": "Philadelphia",
+        "wins": 4,
+        "losses": 7,
+        "apiName": "Philadelphia Eagles"
+      },
+      "ncaa": {
+        "team": "Oklahoma",
+        "wins": 8,
+        "losses": 4,
+        "apiName": "Oklahoma Sooners"
+      },
+      "wild": {
+        "team": "Boise State",
+        "league": "ncaaf",
+        "wins": 11,
+        "losses": 2,
+        "apiName": "Boise State Broncos"
+      },
+      "totalWins": 23
+    },
+    {
       "coach": "Joel",
       "nfl": {
         "team": "Atlanta",
@@ -207,29 +230,6 @@
         "wins": 8,
         "losses": 4,
         "apiName": "Miami (OH) RedHawks"
-      },
-      "totalWins": 22
-    },
-    {
-      "coach": "Terry",
-      "nfl": {
-        "team": "Philadelphia",
-        "wins": 4,
-        "losses": 7,
-        "apiName": "Philadelphia Eagles"
-      },
-      "ncaa": {
-        "team": "Oklahoma",
-        "wins": 8,
-        "losses": 4,
-        "apiName": "Oklahoma Sooners"
-      },
-      "wild": {
-        "team": "Boise State",
-        "league": "ncaaf",
-        "wins": 10,
-        "losses": 2,
-        "apiName": "Boise State Broncos"
       },
       "totalWins": 22
     },
