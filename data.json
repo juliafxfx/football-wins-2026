@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-05T20:27:22.929Z",
+  "updatedAt": "2026-12-06T07:28:23.448Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -27,6 +27,29 @@
       "totalWins": 29
     },
     {
+      "coach": "Kelly Ellis",
+      "nfl": {
+        "team": "Kansas City",
+        "wins": 8,
+        "losses": 3,
+        "apiName": "Kansas City Chiefs"
+      },
+      "ncaa": {
+        "team": "Indiana",
+        "wins": 11,
+        "losses": 2,
+        "apiName": "Indiana Hoosiers"
+      },
+      "wild": {
+        "team": "Houston Cougars",
+        "league": "ncaaf",
+        "wins": 9,
+        "losses": 3,
+        "apiName": "Houston Cougars"
+      },
+      "totalWins": 28
+    },
+    {
       "coach": "Julia",
       "nfl": {
         "team": "Jacksonville",
@@ -46,29 +69,6 @@
         "wins": 8,
         "losses": 4,
         "apiName": "Kentucky Wildcats"
-      },
-      "totalWins": 27
-    },
-    {
-      "coach": "Kelly Ellis",
-      "nfl": {
-        "team": "Kansas City",
-        "wins": 8,
-        "losses": 3,
-        "apiName": "Kansas City Chiefs"
-      },
-      "ncaa": {
-        "team": "Indiana",
-        "wins": 10,
-        "losses": 2,
-        "apiName": "Indiana Hoosiers"
-      },
-      "wild": {
-        "team": "Houston Cougars",
-        "league": "ncaaf",
-        "wins": 9,
-        "losses": 3,
-        "apiName": "Houston Cougars"
       },
       "totalWins": 27
     },
@@ -175,7 +175,7 @@
       "ncaa": {
         "team": "Texas",
         "wins": 10,
-        "losses": 2,
+        "losses": 3,
         "apiName": "Texas Longhorns"
       },
       "wild": {
@@ -221,7 +221,7 @@
       "ncaa": {
         "team": "Miami, FL",
         "wins": 11,
-        "losses": 1,
+        "losses": 2,
         "apiName": "Miami Hurricanes"
       },
       "wild": {
@@ -230,6 +230,29 @@
         "wins": 8,
         "losses": 4,
         "apiName": "Miami (OH) RedHawks"
+      },
+      "totalWins": 22
+    },
+    {
+      "coach": "Montse",
+      "nfl": {
+        "team": "New England",
+        "wins": 6,
+        "losses": 5,
+        "apiName": "New England Patriots"
+      },
+      "ncaa": {
+        "team": "Georgia",
+        "wins": 12,
+        "losses": 1,
+        "apiName": "Georgia Bulldogs"
+      },
+      "wild": {
+        "team": "Maryland",
+        "league": "ncaaf",
+        "wins": 4,
+        "losses": 8,
+        "apiName": "Maryland Terrapins"
       },
       "totalWins": 22
     },
@@ -253,29 +276,6 @@
         "wins": 6,
         "losses": 6,
         "apiName": "South Carolina Gamecocks"
-      },
-      "totalWins": 21
-    },
-    {
-      "coach": "Montse",
-      "nfl": {
-        "team": "New England",
-        "wins": 6,
-        "losses": 5,
-        "apiName": "New England Patriots"
-      },
-      "ncaa": {
-        "team": "Georgia",
-        "wins": 11,
-        "losses": 1,
-        "apiName": "Georgia Bulldogs"
-      },
-      "wild": {
-        "team": "Maryland",
-        "league": "ncaaf",
-        "wins": 4,
-        "losses": 8,
-        "apiName": "Maryland Terrapins"
       },
       "totalWins": 21
     },
