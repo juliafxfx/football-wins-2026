@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-10T22:37:49.825Z",
+  "updatedAt": "2026-12-11T15:01:43.189Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -20,11 +20,11 @@
       "wild": {
         "team": "Minnesota Vikings",
         "league": "nfl",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "apiName": "Minnesota Vikings"
       },
-      "totalWins": 31
+      "totalWins": 32
     },
     {
       "coach": "Kelly Ellis",
@@ -192,7 +192,7 @@
       "nfl": {
         "team": "New England",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "apiName": "New England Patriots"
       },
       "ncaa": {
