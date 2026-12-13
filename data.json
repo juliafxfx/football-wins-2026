@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-12T09:31:10.306Z",
+  "updatedAt": "2026-12-13T04:22:57.304Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -159,7 +159,7 @@
         "team": "Navy",
         "league": "ncaaf",
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "apiName": "Navy Midshipmen"
       },
       "totalWins": 24
