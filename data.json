@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-19T05:08:15.559Z",
+  "updatedAt": "2026-12-19T12:01:14.924Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -188,6 +188,29 @@
       "totalWins": 25
     },
     {
+      "coach": "Christy",
+      "nfl": {
+        "team": "San Francisco",
+        "wins": 13,
+        "losses": 1,
+        "apiName": "San Francisco 49ers"
+      },
+      "ncaa": {
+        "team": "LSU",
+        "wins": 7,
+        "losses": 5,
+        "apiName": "LSU Tigers"
+      },
+      "wild": {
+        "team": "Washington State",
+        "league": "ncaaf",
+        "wins": 3,
+        "losses": 9,
+        "apiName": "Washington State Cougars"
+      },
+      "totalWins": 23
+    },
+    {
       "coach": "Montse",
       "nfl": {
         "team": "New England",
@@ -255,29 +278,6 @@
         "apiName": "Boise State Broncos"
       },
       "totalWins": 23
-    },
-    {
-      "coach": "Christy",
-      "nfl": {
-        "team": "San Francisco",
-        "wins": 12,
-        "losses": 1,
-        "apiName": "San Francisco 49ers"
-      },
-      "ncaa": {
-        "team": "LSU",
-        "wins": 7,
-        "losses": 5,
-        "apiName": "LSU Tigers"
-      },
-      "wild": {
-        "team": "Washington State",
-        "league": "ncaaf",
-        "wins": 3,
-        "losses": 9,
-        "apiName": "Washington State Cougars"
-      },
-      "totalWins": 22
     },
     {
       "coach": "Joel",
@@ -468,7 +468,7 @@
       "nfl": {
         "team": "LA Chargers",
         "wins": 2,
-        "losses": 11,
+        "losses": 12,
         "apiName": "Los Angeles Chargers"
       },
       "ncaa": {
