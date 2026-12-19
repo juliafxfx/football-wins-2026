@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-18T21:57:28.631Z",
+  "updatedAt": "2026-12-19T05:08:15.559Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -37,7 +37,7 @@
       "ncaa": {
         "team": "Indiana",
         "wins": 11,
-        "losses": 2,
+        "losses": 3,
         "apiName": "Indiana Hoosiers"
       },
       "wild": {
@@ -96,6 +96,29 @@
       "totalWins": 27
     },
     {
+      "coach": "Alexis",
+      "nfl": {
+        "team": "Buffalo",
+        "wins": 11,
+        "losses": 2,
+        "apiName": "Buffalo Bills"
+      },
+      "ncaa": {
+        "team": "Alabama",
+        "wins": 10,
+        "losses": 3,
+        "apiName": "Alabama Crimson Tide"
+      },
+      "wild": {
+        "team": "Navy",
+        "league": "ncaaf",
+        "wins": 5,
+        "losses": 7,
+        "apiName": "Navy Midshipmen"
+      },
+      "totalWins": 26
+    },
+    {
       "coach": "Kelly Hanik",
       "nfl": {
         "team": "Chicago",
@@ -140,29 +163,6 @@
         "apiName": "Ole Miss Rebels"
       },
       "totalWins": 26
-    },
-    {
-      "coach": "Alexis",
-      "nfl": {
-        "team": "Buffalo",
-        "wins": 11,
-        "losses": 2,
-        "apiName": "Buffalo Bills"
-      },
-      "ncaa": {
-        "team": "Alabama",
-        "wins": 9,
-        "losses": 3,
-        "apiName": "Alabama Crimson Tide"
-      },
-      "wild": {
-        "team": "Navy",
-        "league": "ncaaf",
-        "wins": 5,
-        "losses": 7,
-        "apiName": "Navy Midshipmen"
-      },
-      "totalWins": 25
     },
     {
       "coach": "Ellie",
@@ -326,6 +326,29 @@
       "totalWins": 21
     },
     {
+      "coach": "Andy",
+      "nfl": {
+        "team": "Houston",
+        "wins": 5,
+        "losses": 8,
+        "apiName": "Houston Texans"
+      },
+      "ncaa": {
+        "team": "BYU",
+        "wins": 11,
+        "losses": 2,
+        "apiName": "BYU Cougars"
+      },
+      "wild": {
+        "team": "Kansas State",
+        "league": "ncaaf",
+        "wins": 4,
+        "losses": 8,
+        "apiName": "Kansas State Wildcats"
+      },
+      "totalWins": 20
+    },
+    {
       "coach": "Katy",
       "nfl": {
         "team": "Green Bay",
@@ -347,29 +370,6 @@
         "apiName": "Tampa Bay Buccaneers"
       },
       "totalWins": 20
-    },
-    {
-      "coach": "Andy",
-      "nfl": {
-        "team": "Houston",
-        "wins": 5,
-        "losses": 8,
-        "apiName": "Houston Texans"
-      },
-      "ncaa": {
-        "team": "BYU",
-        "wins": 10,
-        "losses": 2,
-        "apiName": "BYU Cougars"
-      },
-      "wild": {
-        "team": "Kansas State",
-        "league": "ncaaf",
-        "wins": 4,
-        "losses": 8,
-        "apiName": "Kansas State Wildcats"
-      },
-      "totalWins": 19
     },
     {
       "coach": "Chrissy",
