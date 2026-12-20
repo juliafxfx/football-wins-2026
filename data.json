@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-20T04:56:55.430Z",
+  "updatedAt": "2026-12-20T12:10:55.356Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -60,7 +60,7 @@
       "ncaa": {
         "team": "Texas Tech",
         "wins": 11,
-        "losses": 2,
+        "losses": 3,
         "apiName": "Texas Tech Red Raiders"
       },
       "wild": {
@@ -211,6 +211,29 @@
       "totalWins": 23
     },
     {
+      "coach": "Joel",
+      "nfl": {
+        "team": "Atlanta",
+        "wins": 3,
+        "losses": 10,
+        "apiName": "Atlanta Falcons"
+      },
+      "ncaa": {
+        "team": "Miami, FL",
+        "wins": 12,
+        "losses": 2,
+        "apiName": "Miami Hurricanes"
+      },
+      "wild": {
+        "team": "Miami, OH",
+        "league": "ncaaf",
+        "wins": 8,
+        "losses": 4,
+        "apiName": "Miami (OH) RedHawks"
+      },
+      "totalWins": 23
+    },
+    {
       "coach": "Montse",
       "nfl": {
         "team": "New England",
@@ -278,29 +301,6 @@
         "apiName": "Boise State Broncos"
       },
       "totalWins": 23
-    },
-    {
-      "coach": "Joel",
-      "nfl": {
-        "team": "Atlanta",
-        "wins": 3,
-        "losses": 10,
-        "apiName": "Atlanta Falcons"
-      },
-      "ncaa": {
-        "team": "Miami, FL",
-        "wins": 11,
-        "losses": 2,
-        "apiName": "Miami Hurricanes"
-      },
-      "wild": {
-        "team": "Miami, OH",
-        "league": "ncaaf",
-        "wins": 8,
-        "losses": 4,
-        "apiName": "Miami (OH) RedHawks"
-      },
-      "totalWins": 22
     },
     {
       "coach": "Clcely",
