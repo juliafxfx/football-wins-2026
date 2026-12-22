@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-22T13:57:55.431Z",
+  "updatedAt": "2026-12-22T23:03:20.839Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -204,11 +204,11 @@
       "wild": {
         "team": "Miami, OH",
         "league": "ncaaf",
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "apiName": "Miami (OH) RedHawks"
       },
-      "totalWins": 24
+      "totalWins": 25
     },
     {
       "coach": "Montse",
