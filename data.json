@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-22T00:32:21.769Z",
+  "updatedAt": "2026-12-22T13:57:55.431Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -54,7 +54,7 @@
       "nfl": {
         "team": "Kansas City",
         "wins": 9,
-        "losses": 4,
+        "losses": 5,
         "apiName": "Kansas City Chiefs"
       },
       "ncaa": {
@@ -211,6 +211,29 @@
       "totalWins": 24
     },
     {
+      "coach": "Montse",
+      "nfl": {
+        "team": "New England",
+        "wins": 8,
+        "losses": 6,
+        "apiName": "New England Patriots"
+      },
+      "ncaa": {
+        "team": "Georgia",
+        "wins": 12,
+        "losses": 1,
+        "apiName": "Georgia Bulldogs"
+      },
+      "wild": {
+        "team": "Maryland",
+        "league": "ncaaf",
+        "wins": 4,
+        "losses": 8,
+        "apiName": "Maryland Terrapins"
+      },
+      "totalWins": 24
+    },
+    {
       "coach": "Christy",
       "nfl": {
         "team": "San Francisco",
@@ -230,29 +253,6 @@
         "wins": 3,
         "losses": 9,
         "apiName": "Washington State Cougars"
-      },
-      "totalWins": 23
-    },
-    {
-      "coach": "Montse",
-      "nfl": {
-        "team": "New England",
-        "wins": 7,
-        "losses": 6,
-        "apiName": "New England Patriots"
-      },
-      "ncaa": {
-        "team": "Georgia",
-        "wins": 12,
-        "losses": 1,
-        "apiName": "Georgia Bulldogs"
-      },
-      "wild": {
-        "team": "Maryland",
-        "league": "ncaaf",
-        "wins": 4,
-        "losses": 8,
-        "apiName": "Maryland Terrapins"
       },
       "totalWins": 23
     },
