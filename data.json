@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-26T12:58:45.010Z",
+  "updatedAt": "2026-12-26T21:47:14.483Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -428,7 +428,7 @@
       "ncaa": {
         "team": "Virginia",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "apiName": "Virginia Cavaliers"
       },
       "wild": {
