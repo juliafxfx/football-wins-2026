@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-26T21:47:14.483Z",
+  "updatedAt": "2026-12-27T05:41:45.303Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -82,7 +82,7 @@
       },
       "ncaa": {
         "team": "JMU",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "apiName": "James Madison Dukes"
       },
@@ -93,7 +93,7 @@
         "losses": 4,
         "apiName": "Auburn Tigers"
       },
-      "totalWins": 28
+      "totalWins": 29
     },
     {
       "coach": "Alexis",
@@ -389,7 +389,7 @@
         "team": "Pitt",
         "league": "ncaaf",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "apiName": "Pittsburgh Panthers"
       },
       "totalWins": 20
