@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-28T22:25:23.857Z",
+  "updatedAt": "2026-12-29T07:02:43.117Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -457,11 +457,11 @@
       "wild": {
         "team": "Arizona Wildcats",
         "league": "ncaaf",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "apiName": "Arizona Wildcats"
       },
-      "totalWins": 15
+      "totalWins": 16
     },
     {
       "coach": "Kat",
