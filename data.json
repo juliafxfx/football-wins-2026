@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-30T06:20:19.838Z",
+  "updatedAt": "2026-12-30T23:27:55.550Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -89,11 +89,11 @@
       "wild": {
         "team": "Auburn",
         "league": "ncaaf",
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "apiName": "Auburn Tigers"
       },
-      "totalWins": 29
+      "totalWins": 30
     },
     {
       "coach": "Alexis",
@@ -136,7 +136,7 @@
         "team": "Louisville",
         "league": "ncaaf",
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "apiName": "Louisville Cardinals"
       },
       "totalWins": 27
