@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-31T14:39:17.267Z",
+  "updatedAt": "2026-12-31T23:35:17.319Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -152,7 +152,7 @@
       "ncaa": {
         "team": "SMU",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "apiName": "SMU Mustangs"
       },
       "wild": {
