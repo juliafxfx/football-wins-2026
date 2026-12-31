@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "Big Balls Sports Data standings",
-  "updatedAt": "2026-12-30T23:27:55.550Z",
+  "updatedAt": "2026-12-31T06:16:30.587Z",
   "leaderboard": [
     {
       "coach": "Chuck",
@@ -13,7 +13,7 @@
       },
       "ncaa": {
         "team": "Utah",
-        "wins": 13,
+        "wins": 14,
         "losses": 0,
         "apiName": "Utah Utes"
       },
@@ -24,7 +24,7 @@
         "losses": 5,
         "apiName": "Minnesota Vikings"
       },
-      "totalWins": 35
+      "totalWins": 36
     },
     {
       "coach": "Julia",
@@ -44,7 +44,7 @@
         "team": "Kentucky",
         "league": "ncaaf",
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "apiName": "Kentucky Wildcats"
       },
       "totalWins": 30
@@ -119,6 +119,29 @@
       "totalWins": 28
     },
     {
+      "coach": "Ellie",
+      "nfl": {
+        "team": "Cincinnati",
+        "wins": 10,
+        "losses": 5,
+        "apiName": "Cincinnati Bengals"
+      },
+      "ncaa": {
+        "team": "Penn State",
+        "wins": 8,
+        "losses": 5,
+        "apiName": "Penn State Nittany Lions"
+      },
+      "wild": {
+        "team": "USC Trojans",
+        "league": "ncaaf",
+        "wins": 9,
+        "losses": 3,
+        "apiName": "USC Trojans"
+      },
+      "totalWins": 27
+    },
+    {
       "coach": "Kelly Hanik",
       "nfl": {
         "team": "Chicago",
@@ -165,29 +188,6 @@
       "totalWins": 27
     },
     {
-      "coach": "Ellie",
-      "nfl": {
-        "team": "Cincinnati",
-        "wins": 10,
-        "losses": 5,
-        "apiName": "Cincinnati Bengals"
-      },
-      "ncaa": {
-        "team": "Penn State",
-        "wins": 7,
-        "losses": 5,
-        "apiName": "Penn State Nittany Lions"
-      },
-      "wild": {
-        "team": "USC Trojans",
-        "league": "ncaaf",
-        "wins": 9,
-        "losses": 3,
-        "apiName": "USC Trojans"
-      },
-      "totalWins": 26
-    },
-    {
       "coach": "Joel",
       "nfl": {
         "team": "Atlanta",
@@ -198,7 +198,7 @@
       "ncaa": {
         "team": "Miami, FL",
         "wins": 12,
-        "losses": 2,
+        "losses": 3,
         "apiName": "Miami Hurricanes"
       },
       "wild": {
